@@ -1,0 +1,14 @@
+# Entorno virtual
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de Batfish / Snapshots generados
+snapshot_natkube/
+snapshot_ref/
+snapshot_candidate/
+*.tgz
+
+# Streamlit
+.streamlit/
